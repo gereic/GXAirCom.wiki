@@ -1,8 +1,8 @@
 
-<img src=https://github.com/gereic/GXAirCom/blob/master/images/image8.png alt="GXAirCom Logo" class="center">
+<img src=https://github.com/gereic/GXAirCom/blob/master/images/image8.png alt="GXAirCom Logo">
 <br>
 
-<img src=https://github.com/gereic/GXAirCom/blob/master/images/GXAirCom_TTGO_T-Beam_3d_render.png width="400" class="center">
+<img src=https://github.com/gereic/GXAirCom/blob/master/images/GXAirCom_TTGO_T-Beam_3d_render.png alt="3d Render" width="300">
 <br>
 
 GXAirCom is a software solution written and programmed by Gerald Eichner to work in low budget hardware devices that uses LoRa frequencies.
