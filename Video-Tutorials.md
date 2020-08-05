@@ -1,5 +1,3 @@
-# VIDEO TUTORIALS
-
 ## 1. Powering on and off GXAirCom on the TTGO T-Beam V1.x
 
 https://youtu.be/pDw-knOlMTM
