@@ -18,3 +18,6 @@ https://youtu.be/GcyKOrJ4tJQ
 
 https://youtu.be/ZNgsC59v9tc
 
+## 6. Using GXAirCom web interface to broadcast messages to LK8000
+
+https://youtu.be/i8g8ZX_FNuY
