@@ -14,3 +14,7 @@ It' has been tested to have a direct useful range of more than 20km on flying ai
 It works on FANET (Flying ad-hoc network), a radio network protocol adopted by many flying aircrafts, specially on the free flying community, that uses the 868mhz or 915mhz band.
 
 It also can be used to broadcast positions to internet from an internet connected device (airborne or ground station), that receives all the radio signals, process and upload their positions to a website where the flying aircrafts can be viewed from any web browser. 
+
+Download a basic pdf with instructions and settings.
+
+[https://github.com/gereic/GXAirCom/blob/master/doc/20200723%20-%20GXAirCom%20-%20A%20LoRa%20communication%20device%20for%20free%20flying.pdf](https://github.com/gereic/GXAirCom/blob/master/doc/20200723%20-%20GXAirCom%20-%20A%20LoRa%20communication%20device%20for%20free%20flying.pdf)
