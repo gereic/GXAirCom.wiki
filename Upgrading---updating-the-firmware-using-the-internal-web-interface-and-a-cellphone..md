@@ -53,3 +53,8 @@ Also you can see all the options that are available through the web interface. W
 4.4. Reconnect to the GXAirCom, and once more get into the web inteface or refresh your phone browser.
 4.5. Repeat the process but this time with the file firmware_xxxxxx.bin. This file is bigger so it should take for  Be aware that the firmware version that appears on top of the web interface correspond to the "firmware_xxxxx.bin" file so the spiffs_xxxx.bin do not show the version at the momment.
 
+# Troubleshooting
+After version 2.2. the device id changed from 07XXXX to 08XXXX, so your will also "loose" your wifi network automatic connection, as the wifi broadcast name is different now. If the flashing is not working as supossed, check that you are actually connected to the gxaircom wifi and not to your local internet router. 
+
+Also it´s nice to check the settings after you finish the upgrade, as some settings probably will need to be "re-set". For example output power could be left blank on some cases.  
+And probably you will also find out some nice things that you didn´t knew about, when looking up into the settings, like on the ground station mode, the posibility to broadcast weather information throught fanet radio network, that can be already processed by some flight software such as lk8000.
