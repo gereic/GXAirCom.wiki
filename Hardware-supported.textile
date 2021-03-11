@@ -1,1 +1,112 @@
-<html><body class="c4"><h1 class="c13" id="h.ybhnl8nh7hp1"><span class="c2">HARDWARE SUPPORTED</span></h1><p class="c3 c5"><span class="c0"></span></p><a id="t.00acbd626c530a6b5cd732e6646db8531e5e4a21"></a><a id="t.0"></a><table class="c12"><tbody><tr class="c1"><td class="c7" colspan="1" rowspan="1"><p class="c3"><span class="c11"><a class="c6" href="https://www.google.com/url?q=http://www.lilygo.cn/prod_view.aspx?TypeId%3D50033%26Id%3D1317%26FId%3Dt3:50033:3&amp;sa=D&amp;ust=1596584412071000&amp;usg=AOvVaw1AD5PgeQvZSYU0pFja0Osu">LILYGO&reg; TTGO Meshtastic T-Beam V1.1 ESP32 433/868/915/923Mhz WiFi Bluetooth ESP32 GPS NEO-6M SMA 18650 Battery Holder With OLED</a></span></p><p class="c3 c5"><span class="c0"></span></p><p class="c3"><span class="c0">Tested on:</span></p><p class="c3"><span class="c0">T22_V1.1 20191212</span></p><p class="c3"><span class="c0">T22_V1.0 20190612</span></p><p class="c3"><span class="c0">It also works without the Oled display.</span></p><p class="c3 c5"><span class="c0"></span></p><ul class="c8 lst-kix_n5a822f0fofr-0 start"><li class="c9 c10"><span class="c0">Full featured software implementation.</span></li></ul></td><td class="c7" colspan="1" rowspan="1"><p class="c3"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 298.00px; height: 254.00px;"><img alt="" src="https://github.com/gereic/GXAirCom/blob/master/images/image43.jpg" width="400" title=""></span></p></td></tr><tr class="c1"><td class="c7" colspan="1" rowspan="1"><p class="c9"><span class="c11"><a class="c6" href="https://www.google.com/url?q=http://www.lilygo.cn/prod_view.aspx?TypeId%3D50033%26Id%3D1237%26FId%3Dt3:50033:3&amp;sa=D&amp;ust=1596584412073000&amp;usg=AOvVaw2q1nkMIdp4jKBYgUxaPKJH">LILYGO&reg; TTGO T-Beam V0.7 ESP32 868/915Mhz WiFi Wireless Bluetooth Module GPS NEO-6M SMA LORA 32 18650 Battery Holder</a></span></p><p class="c9 c5"><span class="c0"></span></p><p class="c5 c9"><span class="c0"></span></p><p class="c9"><span class="c0">TTGO- TBeam T22_V05 (20180608) Tested</span></p><p class="c9"><span class="c0">TTGO T-Beam T22_V07 (20180711)</span></p><p class="c9 c5"><span class="c0"></span></p><ul class="c8 lst-kix_n5a822f0fofr-0"><li class="c9 c10"><span class="c0">Full featured software implementation. &nbsp;</span></li></ul></td><td class="c7" colspan="1" rowspan="1"><p class="c9"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 298.00px; height: 209.00px;"><img alt="" src="https://github.com/gereic/GXAirCom/blob/master/images/image31.jpg" width="400" title=""></span></p></td></tr><tr class="c1"><td class="c7" colspan="1" rowspan="1"><p class="c9"><span class="c11"><a class="c6" href="https://www.google.com/url?q=https://heltec.org/project/wifi-lora-32/&amp;sa=D&amp;ust=1596584412075000&amp;usg=AOvVaw0Iuad31U8w6xXMY7sRr_Nd">Heltec Wifi Lora 32 (V1 tested)</a></span></p><p class="c9 c5"><span class="c0"></span></p><ul class="c8 lst-kix_dlf02ruututf-0 start"><li class="c9 c10"><span class="c0">Only working on Ground station mode.</span></li></ul><p class="c9 c5"><span class="c0"></span></p></td><td class="c7" colspan="1" rowspan="1"><p class="c9"><span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 298.00px; height: 111.00px;"><img alt="" src="https://github.com/gereic/GXAirCom/blob/master/images/image65.png" width="400" title=""></span></p></td></tr></tbody></table><p class="c3 c5"><span class="c0"></span></p></body></html>
+<html>
+
+    <body class="c4">
+        <h1 class="c13" id="h.ybhnl8nh7hp1"><span class="c2">HARDWARE
+                SUPPORTED</span></h1>
+        <p class="c3 c5"><span class="c0"></span></p><a id="t.00acbd626c530a6b5cd732e6646db8531e5e4a21"></a><a
+            id="t.0"></a>
+        <table class="c12">
+            <tbody>
+                <tr class="c1">
+                    <td class="c7" colspan="1" rowspan="1">
+                        <p class="c3"><span class="c11"><a class="c6"
+                                    href="https://www.google.com/url?q=http://www.lilygo.cn/prod_view.aspx?TypeId%3D50033%26Id%3D1317%26FId%3Dt3:50033:3&amp;sa=D&amp;ust=1596584412071000&amp;usg=AOvVaw1AD5PgeQvZSYU0pFja0Osu">LILYGO&reg;
+                                    TTGO Meshtastic T-Beam V1.1 ESP32
+                                    433/868/915/923Mhz WiFi Bluetooth ESP32 GPS
+                                    NEO-6M SMA 18650 Battery Holder With OLED</a></span></p>
+                        <p class="c3 c5"><span class="c0"></span></p>
+                        <p class="c3"><span class="c0">Tested on:</span></p>
+                        <p class="c3"><span class="c0">T22_V1.1 20191212</span></p>
+                        <p class="c3"><span class="c0">T22_V1.0 20190612</span></p>
+                        <p class="c3"><span class="c0">It also works without
+                                the Oled display.</span></p>
+                        <p class="c3 c5"><span class="c0"></span></p>
+                        <ul class="c8
+                            lst-kix_n5a822f0fofr-0 start">
+                            <li class="c9 c10"><span class="c0">Full featured software
+                                    implementation.</span></li>
+                        </ul>
+                        <p class="c3"><span class="c0">It also works with
+                            the ePaper display.</span></p>
+                        <p class="c3"><span class="c11"><a class="c6"
+                            href="https://www.waveshare.com/wiki/2.9inch_e-Paper_Module">Waveshare 2.9" 296×128 ePaper</a></span></p>
+                    </td>
+                    <td class="c7" colspan="1" rowspan="1">
+                        <p class="c3"><span style="overflow: hidden; display: inline-block;
+                                margin: 0.00px 0.00px; border: 0.00px solid
+                                #000000; transform: rotate(0.00rad)
+                                translateZ(0px); -webkit-transform:
+                                rotate(0.00rad) translateZ(0px); width:
+                                298.00px; height: 254.00px;"><img alt=""
+                                    src="https://github.com/gereic/GXAirCom/blob/master/images/image43.jpg" width="400"
+                                    title=""></span></p>
+                                    <p class="c3"><span style="overflow: hidden; display: inline-block;
+                                        margin: 0.00px 0.00px; border: 0.00px solid
+                                        #000000; transform: rotate(0.00rad)
+                                        translateZ(0px); -webkit-transform:
+                                        rotate(0.00rad) translateZ(0px); width:
+                                        298.00px; height: 254.00px;"><img alt=""
+                                            src="https://github.com/gereic/GXAirCom/blob/master/images/e_ink_resistor_remove.jpg" width="400"
+                                            title=""></span></p>
+                    </td>
+                </tr>
+                
+                <tr class="c1">
+                    <td class="c7" colspan="1" rowspan="1">
+                        <p class="c9"><span class="c11"><a class="c6"
+                                    href="https://www.google.com/url?q=http://www.lilygo.cn/prod_view.aspx?TypeId%3D50033%26Id%3D1237%26FId%3Dt3:50033:3&amp;sa=D&amp;ust=1596584412073000&amp;usg=AOvVaw2q1nkMIdp4jKBYgUxaPKJH">LILYGO&reg;
+                                    TTGO T-Beam V0.7 ESP32 868/915Mhz WiFi
+                                    Wireless Bluetooth Module GPS NEO-6M SMA
+                                    LORA 32 18650 Battery Holder</a></span></p>
+                        <p class="c9 c5"><span class="c0"></span></p>
+                        <p class="c5 c9"><span class="c0"></span></p>
+                        <p class="c9"><span class="c0">TTGO- TBeam T22_V05
+                                (20180608) Tested</span></p>
+                        <p class="c9"><span class="c0">TTGO T-Beam T22_V07 (20180711)</span></p>
+                        <p class="c9 c5"><span class="c0"></span></p>
+                        <ul class="c8 lst-kix_n5a822f0fofr-0">
+                            <li class="c9
+                                c10"><span class="c0">Full featured software
+                                    implementation. &nbsp;</span></li>
+                        </ul>
+                    </td>
+                    <td class="c7" colspan="1" rowspan="1">
+                        <p class="c9"><span style="overflow: hidden; display: inline-block;
+                                margin: 0.00px 0.00px; border: 0.00px solid
+                                #000000; transform: rotate(0.00rad)
+                                translateZ(0px); -webkit-transform:
+                                rotate(0.00rad) translateZ(0px); width:
+                                298.00px; height: 209.00px;"><img alt=""
+                                    src="https://github.com/gereic/GXAirCom/blob/master/images/image31.jpg" width="400"
+                                    title=""></span></p>
+                    </td>
+                </tr>
+                <tr class="c1">
+                    <td class="c7" colspan="1" rowspan="1">
+                        <p class="c9"><span class="c11"><a class="c6"
+                                    href="https://www.google.com/url?q=https://heltec.org/project/wifi-lora-32/&amp;sa=D&amp;ust=1596584412075000&amp;usg=AOvVaw0Iuad31U8w6xXMY7sRr_Nd">Heltec
+                                    Wifi Lora 32 (V1 tested)</a></span></p>
+                        <p class="c9 c5"><span class="c0"></span></p>
+                        <ul class="c8 lst-kix_dlf02ruututf-0 start">
+                            <li class="c9 c10"><span class="c0">Only working on
+                                    Ground station mode.</span></li>
+                        </ul>
+                        <p class="c9 c5"><span class="c0"></span></p>
+                    </td>
+                    <td class="c7" colspan="1" rowspan="1">
+                        <p class="c9"><span style="overflow: hidden; display: inline-block;
+                                margin: 0.00px 0.00px; border: 0.00px solid
+                                #000000; transform: rotate(0.00rad)
+                                translateZ(0px); -webkit-transform:
+                                rotate(0.00rad) translateZ(0px); width:
+                                298.00px; height: 111.00px;"><img alt=""
+                                    src="https://github.com/gereic/GXAirCom/blob/master/images/image65.png" width="400"
+                                    title=""></span></p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="c3 c5"><span class="c0"></span></p>
+    </body>
+
+</html>
