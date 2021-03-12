@@ -48,6 +48,14 @@
                                         298.00px; height: 254.00px;"><img alt=""
                                             src="https://github.com/gereic/GXAirCom/blob/master/images/e_ink_resistor_remove.jpg" width="400"
                                             title=""></span></p>
+ <p class="c3"><span style="overflow: hidden; display: inline-block;
+                                        margin: 0.00px 0.00px; border: 0.00px solid
+                                        #000000; transform: rotate(0.00rad)
+                                        translateZ(0px); -webkit-transform:
+                                        rotate(0.00rad) translateZ(0px); width:
+                                        298.00px; height: 254.00px;"><img alt=""
+                                            src="https://user-images.githubusercontent.com/36294515/110906998-0f556400-830d-11eb-96ad-a47f10433915.jpg" width="400"
+                                            title=""></span></p>
                     </td>
                 </tr>
                 
