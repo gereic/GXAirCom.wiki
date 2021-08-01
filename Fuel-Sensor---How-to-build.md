@@ -1,16 +1,26 @@
 Items required
 
 XC GUIDE APP from the App Store (Big shout to Indy for implementing the fuel meter)
+
+***
+
 GXAirCom flashed to your TTGO Tbeam 
 
+***
 1 - Soldering Iron :-)
+***
 1 - ESP32 i have used the Mini D1 ESP32
+***
 1 - Flow wheel - https://www.espares.co.uk/product/es1641676?utm_source=google+shopping&utm_medium=shopping&utm_campaign=google+shopping&gclid=CjwKCAjwjJmIBhA4EiwAQdCbxkue9sBWNuHNK3zKw4mz_ESBOcyvGExMezZdTvk3wqIqh3EvGAOd_BoCmz0QAvD_BwE
+
+***
 1 - Some Cable 
+
+***
 1- Watch the 2 videos https://youtu.be/dLdJXD1AKps and https://youtu.be/Fat-BHZ7MAQ
-1 - Read through the code :-)
 
-
+***
+1 - Read through the code :-) 
 
 
 ***
